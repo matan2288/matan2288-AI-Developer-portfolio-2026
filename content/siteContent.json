@@ -36,10 +36,10 @@
       "period": "Jun 2025 – Present",
       "isLatest": true,
       "bullets": [
-        "Agent-Driven Development (ADD) & UI Architecture: Architected a spec-to-code pipeline using context engineering and structured agent workflows, adapting official client designs to existing system architecture or engineering new features and solutions for Apple, Samsung, and Google AEM launches.",
-        "Frontend Infrastructure & Developer Experience: Built reusable JavaScript utilities (WebView routing, asset paths, event tracking) documented in Confluence and approved by the client Lead Web Architect, pairing them with .cursorrules for 10 developers to slash boilerplate code and AI token costs across 55+ weekly tickets.",
-        "AI Workflow & MCP Standardization: Led team-wide adoption of Cursor coding agents, configuring modular rules and MCP toolchains (Figma, DevTools, Bitbucket) to align prompt patterns, prevent AI hallucinations, and standardize delivery.",
-        "Automated a11y Guardrails & Performance: Embedded ADA compliance into the agent coding lifecycle using custom AI guardrails and Chrome DevTools validation, maintaining zero Core Web Vitals regressions."
+        "Agent-Driven Development & UI Architecture: Architected spec-to-code pipelines using context engineering and structured AI workflows to deliver features and adapt client designs for Apple, Samsung, and Google AEM launches.",
+        " Frontend Infrastructure & DevEx: Built reusable JavaScript utilities for WebView routing, asset paths, and event tracking, approved by the client's Lead Web Architect, reducing boilerplate across 55+ weekly tickets.",
+        " AI Workflow & MCP Standardization: Led Cursor agent adoption across 10 developers, standardizing `.cursorrules` and MCP toolchains (Figma, Chrome DevTools, Bitbucket) to reduce hallucinations and token costs.",
+        " Accessibility & Performance: Integrated automated ADA guardrails into AI coding workflows with Chrome DevTools validation, maintaining zero Core Web Vitals regressions."
       ],
       "skills": [
         "Agentic AI & MCP",
@@ -115,12 +115,39 @@
   ],
   "recommendations": [
     {
+      "id": "rec-sdumitra",
+      "author": "Sergiu Alexandru Dumitrascu",
+      "role": "Technical Operations Leader",
+      "company": "Directing Release Management, Product Catalog and Digital Growth",
+      "quote": "I enjoyed working with Matan as part of the UI Development Support team for US Cellular, now T-Mobile. He brings deep UI development expertise, particularly in Adobe Experience Manager (AEM), JavaScript, and performance optimization, combined with the curiosity and persistence to get to the bottom of even the most challenging issues.\nMatan is someone you can rely on. He is dedicated, diligent, always willing to go the extra step, and equally willing to jump in when a teammate needs help. He is also a strong mentor and an excellent partner to work with.\nOne of the things I particularly appreciate about Matan is his willingness to embrace new technologies. His AI knowledge and initiatives have helped put our team on the radar within Amdocs, earning recognition at higher levels of the organization.\nI would gladly work with Matan again in the future and would recommend him without hesitation.",
+      "avatarUrl": "https://media.licdn.com/dms/image/v2/D5603AQF_1VNWibiEbQ/profile-displayphoto-scale_400_400/B56Z51SYbxG8Ag-/0/1780084215762?e=1799280000&v=beta&t=4Y6SomhjKwC7aFatB_lCseSnACLrGJWcOyGKoSbrHgY",
+      "linkedInUrl": "https://www.linkedin.com/in/sdumitra"
+    },
+    {
+      "id": "rec-albert-van-kiel-3071b385",
+      "author": "Albert van Kiel",
+      "role": "Software Engineer",
+      "company": "SkyForce Physical AI",
+      "quote": "I worked with Matan on the same development team, and he is amazing to work with. His ability to learn, problem-solving skills, and adaptability are all excellent. Matan has a great eye for detail and can quickly learn and adapt to new technologies across the entire development stack.\n\nMatan has an excellent work ethic, is a true professional, and brings a lot of positivity to the team.",
+      "avatarUrl": "https://media.licdn.com/dms/image/v2/D4D03AQFeKqu2CHD3FQ/profile-displayphoto-scale_400_400/B4DZ3dzjalH8Ag-/0/1777542775583?e=1799280000&v=beta&t=lB6PDdpCqZtmkVAKdEMluvyfN0PSXKobJRJHyaTyf5I",
+      "linkedInUrl": "https://www.linkedin.com/in/albert-van-kiel-3071b385"
+    },
+    {
+      "id": "rec-dror-moreno",
+      "author": "Dror Moreno",
+      "role": "Engineering Team Lead",
+      "company": "Senior Software Engineer - Java, Backend & Full-Stack (React / TypeScript)",
+      "quote": "Matan, work with me at ussc UIdev team. It is was a privilege to work with a UI developer as dedicated and driven as Matan. During our time working together on uscc ui dev team for digital self-service platform, he consistently stood out not just for his technical capabilities, but for his absolute passion for the craft.And his attentivness for other team members and overall deminer. \nMatan has an exceptional ability to take features from concept all the way to done and handle it with extreme ownership.",
+      "avatarUrl": "https://media.licdn.com/dms/image/v2/D4D03AQF9nSkeJZ6KdQ/profile-displayphoto-scale_400_400/B4DaIwlSevJ0Ag-/0/1796111412116?e=1799280000&v=beta&t=fXzNzESQh3VR88WnFxgahu8EjVc9apGPE0Ri1CH6kjY",
+      "linkedInUrl": "https://www.linkedin.com/in/dror-moreno"
+    },
+    {
       "id": "rec-yasmin-avraham",
       "author": "Yasmin Avraham",
       "role": "Software Developer",
       "company": "Amdocs",
       "quote": "Matan and I worked together on the same team, and it was a great experience. He is very professional, reliable, and takes real responsibility for his work. Collaborating with him was always easy and pleasant because of his positive attitude and great teamwork.",
-      "avatarUrl": "https://media.licdn.com/dms/image/v2/C4D03AQHS457yVUEBzw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1613906863914?e=1795651200&v=beta&t=57s4EU3j21tlRHbDYKbsKRnBeljfGnAVWgRxNjUsTFc",
+      "avatarUrl": "https://media.licdn.com/dms/image/v2/C4D03AQHS457yVUEBzw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1613906863914?e=1799280000&v=beta&t=x3iXTKByD81iIlFWSInpZZqt05ZNm879ZitHdvXreWM",
       "linkedInUrl": "https://www.linkedin.com/in/yasmin-avraham"
     },
     {
@@ -129,7 +156,7 @@
       "role": "Business Analyst",
       "company": "Amdocs",
       "quote": "I had the pleasure of working with Matan on the same project, where I was the Product Owner and he worked as a developer.\n\nWhat I appreciated most about Matan was his willingness to collaborate and find the best solution for both the product and the technical implementation. He was always open to discussing requirements, clarifying details, and working through challenges together.\n\nMatan is a dedicated and reliable professional, with a positive attitude and a strong sense of ownership. Beyond his technical skills, he is someone who is easy to work with and who genuinely contributes to a healthy and productive team environment.\n\nI really enjoyed working with Matan and would be happy to work with him again. I highly recommend him and wish him all the best in his next professional challenge.",
-      "avatarUrl": "https://media.licdn.com/dms/image/v2/C4D03AQF75yhO58TlJQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1634927036590?e=1795651200&v=beta&t=ddLXHyiK_UhYfzkg0x7MoeLs4VpFF1A9N7_UMu8uspQ",
+      "avatarUrl": "https://media.licdn.com/dms/image/v2/C4D03AQF75yhO58TlJQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1634927036590?e=1799280000&v=beta&t=FDVLs8CK01bocKWVB9JZBkbYSxbKm6V9k9SAs_hg3no",
       "linkedInUrl": "https://www.linkedin.com/in/eloisacssantos"
     },
     {
@@ -138,7 +165,7 @@
       "role": "Senior Tech Project Manager",
       "company": "Fayara",
       "quote": "I had the pleasure of working with Matan and can confidently say that he is a highly dedicated, professional, and talented individual.\n\nThroughout our collaboration, he consistently demonstrated strong technical skills, a proactive attitude, and a genuine commitment to delivering high-quality results. His ability to take ownership, collaborate effectively with colleagues, and approach challenges with a solution-oriented mindset made him a valuable member of the team.\n\nBeyond his professional capabilities, he bring a positive attitude, reliability, and a strong team spirit to everything he does.\n\nI truly enjoyed working with him and would highly recommend him to any team or organization looking for a skilled and committed professional. I wish him continued success in their career!",
-      "avatarUrl": "https://media.licdn.com/dms/image/v2/D4D03AQHuEshoT2kZaQ/profile-displayphoto-scale_400_400/B4DZ5LgLUIJ4Ag-/0/1779383188265?e=1795651200&v=beta&t=Ldd5C-OsZXVNSpcxI0QIfhf8rTMr14-wILCDSbrTh2s",
+      "avatarUrl": "https://media.licdn.com/dms/image/v2/D4D03AQHuEshoT2kZaQ/profile-displayphoto-scale_400_400/B4DZ5LgLUIJ4Ag-/0/1779383188265?e=1799280000&v=beta&t=tgUENrtCBeDz2MIpJztkZN2HPqwam9k-cLplkB70qVM",
       "linkedInUrl": "https://www.linkedin.com/in/marios-panteli-88b69b198"
     },
     {
@@ -147,7 +174,7 @@
       "role": "Software Engineer",
       "company": "Amdocs",
       "quote": "I had the pleasure of working with Matan, and he is a highly responsible and dedicated developer. He’s a great team player, reliable, supportive, and always willing to help. Matan is the kind of person who can make a real impact and be a valuable part of any team. I highly recommend him.",
-      "avatarUrl": "https://media.licdn.com/dms/image/v2/C5603AQFnZQZMPxDhEA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1607446226341?e=1795651200&v=beta&t=3eUqKeWQe0tghT_6Km0EZyibOeWHgqWjmrQ_r3enVyQ",
+      "avatarUrl": "https://media.licdn.com/dms/image/v2/C5603AQFnZQZMPxDhEA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1607446226341?e=1799280000&v=beta&t=DBxX4-DhuIPhfh52IG6HLltUalvbp8uaMu0dS8EFwZ4",
       "linkedInUrl": "https://www.linkedin.com/in/ehud-marchi"
     },
     {
@@ -156,7 +183,7 @@
       "role": "Software QA Engineer",
       "company": "Siemens",
       "quote": "I had a great experience working with Matan, his frontend technical skills and collaborative approach make him a wonderful team player. I'd highly recommend him and wish him a very good luck.",
-      "avatarUrl": "https://media.licdn.com/dms/image/v2/D4D03AQGiax7VRW5ZKg/profile-displayphoto-scale_400_400/B4DZqtPL1aGgAg-/0/1763843031987?e=1795651200&v=beta&t=NH_F64x_sEcCbSpe88hpRPVxqWY7oxEt3Fi95G3oSBg",
+      "avatarUrl": "https://media.licdn.com/dms/image/v2/D4D03AQGiax7VRW5ZKg/profile-displayphoto-scale_400_400/B4DZqtPL1aGgAg-/0/1763843031987?e=1799280000&v=beta&t=vCTUbKXDS5LS4UpM6Rsw2gSEN7tgEbiGiit9j3OH3Mg",
       "linkedInUrl": "https://www.linkedin.com/in/adarsh-singh-b651b71b4"
     },
     {
@@ -165,7 +192,7 @@
       "role": "Product Owner",
       "company": "B2B SaaS",
       "quote": "It was a true pleasure working alongside Matan. He is an exceptionally precise and thoughtful software engineer who approaches every problem with high attention to detail.\n\nBeyond his technical sharpness, Matan is the ultimate team player - always willing to jump in to assist teammates, review code thoroughly, and contribute constructively to team discussions. \nI’d welcome the chance to work with him again without hesitation",
-      "avatarUrl": "https://media.licdn.com/dms/image/v2/D4D03AQED8GBUweMlsQ/profile-displayphoto-scale_400_400/B4DZ3Y2WFHJsAg-/0/1777459619068?e=1795651200&v=beta&t=EI4uNpNUUut89m2vQvlsJKTdwnRKQFNCNZe6k_gZPs0",
+      "avatarUrl": "https://media.licdn.com/dms/image/v2/D4D03AQED8GBUweMlsQ/profile-displayphoto-scale_400_400/B4DZ3Y2WFHJsAg-/0/1777459619068?e=1799280000&v=beta&t=V9Ln61TrkeU5qPzTTrZeW1LTEWCAtw_bqnjaxWlGlvk",
       "linkedInUrl": "https://www.linkedin.com/in/noam-shmueli"
     },
     {
@@ -174,7 +201,7 @@
       "role": "Tech Lead",
       "company": "Agentic AI & Full-Stack",
       "quote": "I highly recommend Matan. He is an incredibly hardworking professional who always tackles challenges head-on. He consistently goes above and beyond, taking full ownership of his projects. He is a natural leader who knows how to step up and drive things forward, maintaining the highest level of professionalism in everything he does. Any team would be lucky to have him on board.",
-      "avatarUrl": "https://media.licdn.com/dms/image/v2/C4D03AQEX-1AvyayRTw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1619541513083?e=1795651200&v=beta&t=5GV3q8DGJidSdXg3d8mdVi_Un-g9vFoxebHu4QWRfss",
+      "avatarUrl": "https://media.licdn.com/dms/image/v2/C4D03AQEX-1AvyayRTw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1619541513083?e=1799280000&v=beta&t=x9tJbQNvrd1wJISezNtDH4xS0aSV0Zu9hrRUo6XRjBw",
       "linkedInUrl": "https://www.linkedin.com/in/john-yaghobieh-4baa93107"
     },
     {
@@ -183,7 +210,7 @@
       "role": "Software Engineer",
       "company": "Amdocs",
       "quote": "It was an absolute pleasure working with Matan on our software engineering project. Matan is a highly talented, dedicated, and detail-oriented developer who consistently delivers high-quality code and robust solutions.\n\nThroughout our collaboration, he demonstrated exceptional problem-solving skills, a deep understanding of software architecture, and the ability to tackle complex technical challenges efficiently. Beyond his technical prowess, Matan is a fantastic team player-collaborative, communicative, and always willing to support his peers. Any development team would be lucky to have him.\"",
-      "avatarUrl": "https://media.licdn.com/dms/image/v2/C4D03AQHpAvHrz7-csQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1538035308408?e=1795651200&v=beta&t=IpT7vSBEaRU9kOVj4MP1vYPAeadeMoIttlVuDsGaMK0",
+      "avatarUrl": "https://media.licdn.com/dms/image/v2/C4D03AQHpAvHrz7-csQ/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1538035308408?e=1799280000&v=beta&t=j9KOBObZk5J5_kgtKhx7xcmIa2Gl_RGe-7rvLL5ZfiI",
       "linkedInUrl": "https://www.linkedin.com/in/refael-huri-0a8b48168"
     },
     {
@@ -192,7 +219,7 @@
       "role": "Senior Software Engineer",
       "company": "Amdocs",
       "quote": "I had the pleasure of working with Matan at Amdocs, where we were part of the same team, collaborating on the development of our project's website.\n\nMatan is an excellent UI Developer with strong expertise in React and modern front-end technologies. He consistently demonstrated great technical skills, attention to detail, and the ability to deliver high-quality, clean, and maintainable code.\n\nBeyond his technical abilities, Matan is a great team player, always willing to collaborate, share knowledge, and help others. He is professional, dedicated, and brings a positive attitude to the team.\n\nI highly recommend Matan to any team looking for a talented and reliable Front-End Developer.",
-      "avatarUrl": "https://media.licdn.com/dms/image/v2/C5603AQFG-yXGoJoJ2w/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1545034444673?e=1795651200&v=beta&t=cLxI0sSiSUYtyHEDug51XluXIdp6jhODdZI0EpVnDfc",
+      "avatarUrl": "https://media.licdn.com/dms/image/v2/C5603AQFG-yXGoJoJ2w/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1545034444673?e=1799280000&v=beta&t=WE0ZXieEU9g1x-lecZrLajmlurcMwEcq3oboQijxFyQ",
       "linkedInUrl": "https://www.linkedin.com/in/tomer-steiner-full-stack"
     },
     {
@@ -201,7 +228,7 @@
       "role": "Software Developer",
       "company": "Amdocs",
       "quote": "I had the pleasure of working alongside Matan at Amdocs on the Digital UI program for Altice, where we were both frontend developers on the same customer-facing platform.\n\nMatan is a strong full-stack developer with deep frontend skills. He's highly proficient in React, JavaScript and modern UI tooling. What stands out most is his curiosity and drive to keep improving. He's always among the first to explore new technologies, whether that's upgrading our component tooling or adopting AI-assisted development tools early and showing the team how much time they can save. He did all this while pursuing his degree, which says a lot about his discipline and work ethic.\n\nHe contributed to successful deliveries, including an Okta integration demo that was well received. He's also a great teammate. He's generous with his knowledge, always ready to discuss an architecture idea or help debug a tricky configuration, and he's honest and practical when giving advice.\n\nAny team would be lucky to have Matan. I highly recommend him.",
-      "avatarUrl": "https://media.licdn.com/dms/image/v2/D4D03AQGNAkgrnvW8Qw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1687553332034?e=1795651200&v=beta&t=Ehj9snbI49g1FqauWB9rN2AUCuw-xv4zLJ1rRywD2Jw",
+      "avatarUrl": "https://media.licdn.com/dms/image/v2/D4D03AQGNAkgrnvW8Qw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1687553332034?e=1799280000&v=beta&t=y8C93cfhZb3qGo8pjG0gfvOAQWF_Ww6B5C3gEBM6qTI",
       "linkedInUrl": "https://www.linkedin.com/in/omri-biton-04369b147"
     }
   ],
